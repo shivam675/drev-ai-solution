@@ -1,0 +1,3 @@
+# Core pipeline uses only Python standard library.
+# Optional: enables semantic vector retrieval in addition to BM25.
+sentence-transformers>=2.7.0

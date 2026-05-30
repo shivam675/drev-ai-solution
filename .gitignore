@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+normalized_docs.json
+chunks.json
+retrieval_results.json
+answers.json
+guardrail_report.json
+evaluation_report.json
+cache_report.json
+llm_calls.jsonl
+ollama_prompts.json

@@ -1,0 +1,5 @@
+DrevTrade supports market orders, limit orders, and stop-limit orders.
+
+Market orders attempt to execute immediately at the best available price. Limit orders execute only at the selected limit price or better. Stop-limit orders become limit orders after the stop price is reached.
+
+Users can review open orders from the Orders tab. Cancelling an order is possible only while the order is still open and has not been fully filled.

@@ -1,0 +1,20 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How do I reset my password?"
+    },
+    {
+      "id": "q2",
+      "question": "What are the support contact options?"
+    },
+    {
+      "id": "q3",
+      "question": "Does the platform guarantee profits?"
+    },
+    {
+      "id": "q4",
+      "question": "What order types are available?"
+    }
+  ]
+}
